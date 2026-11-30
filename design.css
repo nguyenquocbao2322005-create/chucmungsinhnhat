@@ -606,6 +606,11 @@ body {
 }
 
 .video-container video {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
     border-radius: 15px;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
 }
@@ -634,4 +639,134 @@ body {
     justify-content: center;
     gap: 20px;
     margin-top: 30px;
+}
+
+/* Responsive for mobile */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px 12px;
+    }
+
+    .birthday-title {
+        font-size: 1.5rem;
+        white-space: normal;
+        margin-bottom: 20px;
+        padding: 14px 16px;
+        border-width: 2px;
+    }
+
+    .progress-container {
+        margin-bottom: 30px;
+    }
+
+    .progress-labels {
+        font-size: 0.7rem;
+        flex-wrap: wrap;
+        gap: 6px 0;
+    }
+
+    .progress-labels .label {
+        flex: 1 1 45%;
+        text-align: center;
+    }
+
+    .stage-container {
+        min-height: 0;
+    }
+
+    .question-box {
+        padding: 24px 18px;
+        margin-bottom: 20px;
+    }
+
+    #question-text {
+        font-size: 1.3rem;
+        margin-bottom: 25px;
+    }
+
+    .button-container {
+        gap: 15px;
+    }
+
+    .btn {
+        padding: 14px 28px;
+        font-size: 1.1rem;
+        width: 45%;
+    }
+
+    .stage h2 {
+        font-size: 1.6rem;
+        margin-bottom: 20px;
+    }
+
+    .stage p {
+        font-size: 1.1rem;
+    }
+
+    .stage-decoration,
+    .stage-decoration-bottom {
+        gap: 12px;
+        margin-bottom: 20px;
+        margin-top: 20px;
+    }
+
+    .decoration-icon {
+        font-size: 1.8rem;
+    }
+
+    .message-box {
+        padding: 20px;
+        margin-top: 20px;
+    }
+
+    .message-box p {
+        font-size: 1.1rem;
+    }
+
+    .video-container {
+        padding: 10px;
+        margin-top: 20px;
+    }
+
+    .video-container video {
+        border-radius: 10px;
+    }
+
+    .letter-3d-container {
+        margin-top: 20px;
+    }
+
+    .envelope-3d {
+        width: min(320px, 85vw);
+        height: min(224px, 60vw);
+    }
+
+    .envelope-3d.opened .envelope-letter {
+        transform: translateY(-110px);
+    }
+
+    .envelope-seal {
+        font-size: 2.2rem;
+        top: 18%;
+    }
+
+    .letter-instruction {
+        font-size: 0.95rem;
+        margin-top: 15px;
+        text-align: center;
+    }
+
+    .nav-btn {
+        padding: 12px 22px;
+        font-size: 1rem;
+    }
+
+    .nav-buttons {
+        gap: 12px;
+    }
+
+    .emote {
+        width: 50px;
+        height: 50px;
+    }
 }

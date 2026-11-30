@@ -19,11 +19,20 @@ function createSnowflake() {
     }, 10000);
 }
 
+// Reduce effects on small screens for better performance
+const isSmallScreen = window.matchMedia('(max-width: 600px)').matches;
+const snowInterval = isSmallScreen ? 300 : 100;
+const snowCount = isSmallScreen ? 30 : 100;
+const heartInterval = isSmallScreen ? 1200 : 500;
+const heartCount = isSmallScreen ? 10 : 30;
+const emoteInterval = isSmallScreen ? 2000 : 800;
+const emoteCount = isSmallScreen ? 8 : 20;
+
 // Create snowflakes continuously
-setInterval(createSnowflake, 100);
+setInterval(createSnowflake, snowInterval);
 
 // Initial snowflakes
-for (let i = 0; i < 100; i++) {
+for (let i = 0; i < snowCount; i++) {
     setTimeout(createSnowflake, i * 50);
 }
 
@@ -47,10 +56,10 @@ function createHeart() {
 }
 
 // Create hearts continuously
-setInterval(createHeart, 500);
+setInterval(createHeart, heartInterval);
 
 // Initial hearts
-for (let i = 0; i < 30; i++) {
+for (let i = 0; i < heartCount; i++) {
     setTimeout(createHeart, i * 200);
 }
 
@@ -76,10 +85,10 @@ function createFloatingEmote() {
 }
 
 // Create floating emotes continuously
-setInterval(createFloatingEmote, 800);
+setInterval(createFloatingEmote, emoteInterval);
 
 // Initial floating emotes
-for (let i = 0; i < 20; i++) {
+for (let i = 0; i < emoteCount; i++) {
     setTimeout(createFloatingEmote, i * 300);
 }
 
