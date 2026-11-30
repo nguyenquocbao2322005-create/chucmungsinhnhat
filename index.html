@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chúc Mừng Sinh Nhật!</title>
+    <link rel="stylesheet" href="design.css">
+</head>
+<body>
+    <div id="snow-container"></div>
+    <div id="heart-container"></div>
+    <div id="emote-container"></div>
+    
+    <div class="container">
+        <h1 class="birthday-title">🎂 Chúc Mừng Sinh Nhật bé Quỳnh! 🎂</h1>
+        
+        <div class="progress-container">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <div class="progress-labels">
+                <span class="label active" data-stage="1">Hỏi đáp baby</span>
+                <span class="label" data-stage="2">Chúc mừng sinh nhật</span>
+                <span class="label" data-stage="3">Video</span>
+                <span class="label" data-stage="4">Lời chúc</span>
+            </div>
+        </div>
+        
+        <div class="stage-container">
+            <!-- Stage 1: Phỏng vấn -->
+            <div class="stage active" id="stage-1">
+                <div class="question-box">
+                    <h2 id="question-text">Em có yêu anh không?</h2>
+                    <div class="button-container">
+                        <button class="btn btn-yes" id="btn-yes">Có</button>
+                        <button class="btn btn-no" id="btn-no">Không</button>
+                    </div>
+                </div>
+                <div class="message-box" id="message-box"></div>
+                <button class="nav-btn" onclick="goToStage(2)">Tiếp theo ➡️</button>
+            </div>
+            
+            <!-- Stage 2: Chúc mừng sinh nhật -->
+            <div class="stage" id="stage-2">
+                <div class="stage-decoration">
+                    <span class="decoration-icon">🎈</span>
+                    <span class="decoration-icon">🎁</span>
+                    <span class="decoration-icon">🎂</span>
+                </div>
+                <h2>🎉 Sinh nhật vui vẻ nhé cô bé ehe! 🎉</h2>
+                <p>Chúc bé một ngày sinh nhật thật vui vẻ và ý nghĩa!</p>
+                <p>Mong rằng mọi điều ước của bé đều thành hiện thực! 💕</p>
+                <div class="stage-decoration-bottom">
+                    <span class="decoration-icon">🎊</span>
+                    <span class="decoration-icon">🎉</span>
+                    <span class="decoration-icon">🥳</span>
+                </div>
+                <div class="nav-buttons">
+                    <button class="nav-btn" onclick="goToStage(1)">⬅️ Quay lại</button>
+                    <button class="nav-btn" onclick="goToStage(3)">Tiếp theo ➡️</button>
+                </div>
+            </div>
+            
+            <!-- Stage 3: Video -->
+            <div class="stage" id="stage-3">
+                <div class="stage-decoration">
+                    <span class="decoration-icon">🎬</span>
+                    <span class="decoration-icon">📹</span>
+                    <span class="decoration-icon">🎥</span>
+                </div>
+                <div class="video-container">
+                    <video controls width="100%" max-width="600px">
+                        <source src="dpt/lv_7713273449506016564_20261130153355.mp4" type="video/mp4">
+                        Trình duyệt của bạn không hỗ trợ video.
+                    </video>
+                </div>
+                <div class="nav-buttons">
+                    <button class="nav-btn" onclick="goToStage(2)">⬅️ Quay lại</button>
+                    <button class="nav-btn" onclick="goToStage(4)">Tiếp theo ➡️</button>
+                </div>
+            </div>
+            
+            <!-- Stage 4: Lời chúc -->
+            <div class="stage" id="stage-4">
+                <div class="stage-decoration">
+                    <span class="decoration-icon">💕</span>
+                    <span class="decoration-icon">💖</span>
+                    <span class="decoration-icon">💗</span>
+                </div>
+                <div class="letter-3d-container">
+                    <div class="envelope-3d" id="envelope-3d">
+                        <div class="envelope-back"></div>
+                        <div class="envelope-letter" id="envelope-letter">
+                            <img src="dpt/loichuc.png" alt="Letter Content" class="letter-image">
+                        </div>
+                        <div class="envelope-front">
+                            <div class="envelope-flap" id="envelope-flap"></div>
+                            <div class="envelope-seal">💝</div>
+                        </div>
+                    </div>
+                    <p class="letter-instruction">Nhấn vào phong thư để mở</p>
+                </div>
+                <div class="stage-decoration-bottom">
+                    <span class="decoration-icon">🌹</span>
+                    <span class="decoration-icon">💐</span>
+                    <span class="decoration-icon">🌸</span>
+                </div>
+                <div class="nav-buttons">
+                    <button class="nav-btn" onclick="goToStage(3)">⬅️ Quay lại</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="control.js"></script>
+</body>
+</html>
